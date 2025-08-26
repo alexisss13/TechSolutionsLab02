@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre Nosotros | TechSolutions</title>
+    <link rel="stylesheet" href="/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+</head>
+
+<body>
+    <%- include('./partials/header') %>
+
+        <main class="container">
+            <section class="about-section">
+                <div class="about-hero animate-in">
+                    <h1>Nuestra Historia</h1>
+                    <div class="about-hero-content">
+                        <div class="about-hero-text">
+                            <p class="lead-text">Fundada en 2020, TechSolutions nació con la visión de transformar el
+                                panorama digital en España y Latinoamérica.</p>
+                            <p>Con más de 100 proyectos exitosos y un equipo de expertos apasionados por la tecnología,
+                                nos hemos convertido en referentes de la transformación digital.</p>
+                        </div>
+                        <div class="about-hero-image">
+                            <img src="/images/office.jpg" alt="TechSolutions Office">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="values-section animate-in">
+                    <div class="mission-vision-grid">
+                        <div class="mission-box">
+                            <div class="icon-container">
+                                <i class="fas fa-rocket"></i>
+                            </div>
+                            <h3>Misión</h3>
+                            <p>Proporcionar soluciones tecnológicas innovadoras que impulsen el éxito de nuestros
+                                clientes en la era digital.</p>
+                            <ul class="values-list">
+                                <li><i class="fas fa-check-circle"></i> Innovación constante</li>
+                                <li><i class="fas fa-check-circle"></i> Calidad garantizada</li>
+                                <li><i class="fas fa-check-circle"></i> Satisfacción del cliente</li>
+                            </ul>
+                        </div>
+                        <div class="vision-box">
+                            <div class="icon-container">
+                                <i class="fas fa-eye"></i>
+                            </div>
+                            <h3>Visión</h3>
+                            <p>Ser líderes en la transformación digital de empresas, reconocidos por nuestra excelencia
+                                e innovación.</p>
+                            <ul class="values-list">
+                                <li><i class="fas fa-check-circle"></i> Liderazgo tecnológico</li>
+                                <li><i class="fas fa-check-circle"></i> Presencia global</li>
+                                <li><i class="fas fa-check-circle"></i> Excelencia operativa</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="achievements-section animate-in">
+                    <div class="achievements-grid">
+                        <div class="achievement-card">
+                            <i class="fas fa-project-diagram"></i>
+                            <h4>100+</h4>
+                            <p>Proyectos Completados</p>
+                        </div>
+                        <div class="achievement-card">
+                            <i class="fas fa-users"></i>
+                            <h4>50+</h4>
+                            <p>Clientes Satisfechos</p>
+                        </div>
+                        <div class="achievement-card">
+                            <i class="fas fa-code-branch"></i>
+                            <h4>1000+</h4>
+                            <p>Commits de Código</p>
+                        </div>
+                    </div>
+                </div>
+
+                <section class="team-section animate-in">
+                    <h2>Nuestro Equipo</h2>
+                    <p class="team-intro">Conoce a los expertos detrás de nuestras soluciones tecnológicas</p>
+                    <div class="team-grid">
+                        <div class="team-member">
+                            <div class="member-image">
+                                <img src="/images/team-1.png" alt="CEO">
+                                <div class="social-links">
+                                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                                    <a href="#"><i class="fab fa-twitter"></i></a>
+                                    <a href="#"><i class="fab fa-github"></i></a>
+                                </div>
+                            </div>
+                            <div class="member-info">
+                                <h4>Alexis Levano</h4>
+                                <p class="role">CEO & Fundador</p>
+                                <p class="bio">10+ años de experiencia en desarrollo de software y gestión de proyectos
+                                    tecnológicos.</p>
+                            </div>
+                        </div>
+                        <div class="team-member">
+                            <div class="member-image">
+                                <img src="/images/team-2.jpeg" alt="CTO">
+                                <div class="social-links">
+                                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                                    <a href="#"><i class="fab fa-twitter"></i></a>
+                                    <a href="#"><i class="fab fa-github"></i></a>
+                                </div>
+                            </div>
+                            <div class="member-info">
+                                <h4>Carlos Rodríguez</h4>
+                                <p class="role">Director Técnico</p>
+                                <p class="bio">Experto en arquitecturas de software y transformación digital.</p>
+                            </div>
+                        </div>
+                        <div class="team-member">
+                            <div class="member-image">
+                                <img src="/images/team-3.jpg" alt="Lead Developer">
+                                <div class="social-links">
+                                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                                    <a href="#"><i class="fab fa-twitter"></i></a>
+                                    <a href="#"><i class="fab fa-github"></i></a>
+                                </div>
+                            </div>
+                            <div class="member-info">
+                                <h4>Antonio Fernandez</h4>
+                                <p class="role">Lead Developer</p>
+                                <p class="bio">Especialista en desarrollo ágil y metodologías DevOps.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </section>
+        </main>
+
+        <%- include('./partials/footer') %>
+
+</body>
+
+</html>

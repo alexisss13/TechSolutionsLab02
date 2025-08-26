@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechSolutions | Innovación Digital</title>
+    <link rel="stylesheet" href="/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <%- include('./partials/header') %>
+
+    <main>
+        <section class="hero-section animate-in">
+            <div class="hero-content">
+                <h2>Transformamos Ideas en<br><span class="highlight">Soluciones Digitales</span></h2>
+                <p class="hero-text">Expertos en desarrollo de software, consultoría tecnológica y soluciones digitales
+                    para
+                    tu
+                    empresa
+                </p>
+                <div class="hero-buttons">
+                    <a href="/contact" class="cta-button primary">Contáctanos</a>
+                    <a href="/services" class="cta-button secondary">Ver Servicios</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="/images/hero.png" alt="Digital Solutions">
+            </div>
+        </section>
+
+        <section class="features-section container">
+            <h2 class="section-title animate-in">Nuestros Servicios Principales</h2>
+            <div class="features-grid">
+                <div class="feature-card animate-in">
+                    <div class="feature-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <div class="feature-content">
+                        <h3>Desarrollo Web</h3>
+                        <p>Creamos sitios web modernos y aplicaciones web personalizadas</p>
+                        <ul class="feature-list">
+                            <li><i class="fas fa-check"></i> Diseño Responsive</li>
+                            <li><i class="fas fa-check"></i> E-commerce</li>
+                            <li><i class="fas fa-check"></i> Aplicaciones Web</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="feature-card animate-in">
+                    <div class="feature-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <div class="feature-content">
+                        <h3>Apps Móviles</h3>
+                        <p>Desarrollo de aplicaciones nativas para iOS y Android</p>
+                        <ul class="feature-list">
+                            <li><i class="fas fa-check"></i> iOS y Android</li>
+                            <li><i class="fas fa-check"></i> UX/UI Moderno</li>
+                            <li><i class="fas fa-check"></i> Apps Empresariales</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="feature-card animate-in">
+                    <div class="feature-icon">
+                        <i class="fas fa-cloud"></i>
+                    </div>
+                    <div class="feature-content">
+                        <h3>Cloud Solutions</h3>
+                        <p>Servicios en la nube y soluciones empresariales</p>
+                        <ul class="feature-list">
+                            <li><i class="fas fa-check"></i> AWS y Azure</li>
+                            <li><i class="fas fa-check"></i> Migración Cloud</li>
+                            <li><i class="fas fa-check"></i> Seguridad Cloud</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="stats-section container animate-in">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <span class="stat-number">100+</span>
+                    <span class="stat-label">Proyectos Completados</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">50+</span>
+                    <span class="stat-label">Clientes Satisfechos</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">5+</span>
+                    <span class="stat-label">Años de Experiencia</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <%- include('./partials/footer') %>
+    
+    <script>
+        // Mobile menu toggle
+        document.querySelector('.mobile-menu-btn').addEventListener('click', function () {
+            document.querySelector('nav').classList.toggle('active');
+        });
+    </script>
+</body>
+
+</html>

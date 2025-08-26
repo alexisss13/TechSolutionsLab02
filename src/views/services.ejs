@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicios | TechSolutions</title>
+    <link rel="stylesheet" href="/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <%- include('./partials/header') %>
+
+        <main>
+            <section class="services-hero">
+                <div class="container">
+                    <h1 class="services-title animate-in">Nuestros Servicios</h1>
+                    <p class="services-subtitle animate-in">Soluciones tecnológicas adaptadas a tus necesidades</p>
+                </div>
+            </section>
+
+            <div class="container">
+                <section class="services-grid">
+                    <div class="service-card animate-in">
+                        <div class="service-image">
+                            <img src="/images/web-dev.jpg" alt="Desarrollo Web">
+                            <div class="service-overlay">
+                                <i class="fas fa-code"></i>
+                            </div>
+                        </div>
+                        <div class="service-content">
+                            <h3>Desarrollo Web</h3>
+                            <p>Sitios web responsivos, aplicaciones web y comercio electrónico utilizando las últimas
+                                tecnologías.
+                            </p>
+                            <ul class="service-features">
+                                <li><i class="fas fa-check"></i> Diseño Responsive</li>
+                                <li><i class="fas fa-check"></i> E-commerce</li>
+                                <li><i class="fas fa-check"></i> SEO Optimizado</li>
+                                <li><i class="fas fa-check"></i> Alto Rendimiento</li>
+                            </ul>
+                            <a href="/contact" class="service-cta">Solicitar Información</a>
+                        </div>
+                    </div>
+
+                    <div class="service-card animate-in">
+                        <div class="service-image">
+                            <img src="/images/mobile-dev.jpg" alt="Desarrollo Móvil">
+                            <div class="service-overlay">
+                                <i class="fas fa-mobile-alt"></i>
+                            </div>
+                        </div>
+                        <div class="service-content">
+                            <h3>Desarrollo Móvil</h3>
+                            <p>Aplicaciones nativas y multiplataforma para iOS y Android.</p>
+                            <ul class="service-features">
+                                <li><i class="fas fa-check"></i> Apps Nativas</li>
+                                <li><i class="fas fa-check"></i> React Native</li>
+                                <li><i class="fas fa-check"></i> Flutter</li>
+                                <li><i class="fas fa-check"></i> UX/UI Moderno</li>
+                            </ul>
+                            <a href="/contact" class="service-cta">Solicitar Información</a>
+                        </div>
+                    </div>
+
+                    <div class="service-card animate-in">
+                        <div class="service-image">
+                            <img src="/images/cloud.jpg" alt="Cloud Solutions">
+                            <div class="service-overlay">
+                                <i class="fas fa-cloud"></i>
+                            </div>
+                        </div>
+                        <div class="service-content">
+                            <h3>Cloud Solutions</h3>
+                            <p>Servicios en la nube, migración y optimización de infraestructura.</p>
+                            <ul class="service-features">
+                                <li><i class="fas fa-check"></i> AWS & Azure</li>
+                                <li><i class="fas fa-check"></i> Migración Cloud</li>
+                                <li><i class="fas fa-check"></i> Seguridad</li>
+                                <li><i class="fas fa-check"></i> Escalabilidad</li>
+                            </ul>
+                            <a href="/contact" class="service-cta">Solicitar Información</a>
+                        </div>
+                    </div>
+
+                    <div class="service-card animate-in">
+                        <div class="service-image">
+                            <img src="/images/consulting.jpg" alt="Consultoría IT">
+                            <div class="service-overlay">
+                                <i class="fas fa-lightbulb"></i>
+                            </div>
+                        </div>
+                        <div class="service-content">
+                            <h3>Consultoría IT</h3>
+                            <p>Asesoramiento estratégico y transformación digital para empresas.</p>
+                            <ul class="service-features">
+                                <li><i class="fas fa-check"></i> Análisis Digital</li>
+                                <li><i class="fas fa-check"></i> Estrategia Tech</li>
+                                <li><i class="fas fa-check"></i> Optimización</li>
+                                <li><i class="fas fa-check"></i> Capacitación</li>
+                            </ul>
+                            <a href="/contact" class="service-cta">Solicitar Información</a>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="why-choose-us animate-in">
+                    <h2>¿Por qué elegirnos?</h2>
+                    <div class="benefits-grid">
+                        <div class="benefit-card">
+                            <i class="fas fa-clock"></i>
+                            <h4>Entrega Puntual</h4>
+                            <p>Cumplimos con los plazos establecidos</p>
+                        </div>
+                        <div class="benefit-card">
+                            <i class="fas fa-shield-alt"></i>
+                            <h4>Calidad Garantizada</h4>
+                            <p>Soluciones robustas y seguras</p>
+                        </div>
+                        <div class="benefit-card">
+                            <i class="fas fa-headset"></i>
+                            <h4>Soporte 24/7</h4>
+                            <p>Asistencia técnica continua</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+
+        <%- include('./partials/footer') %>
+</body>
+
+</html>
